@@ -35,6 +35,7 @@ local.properties
 !node_modules/
 node_modules/*
 !node_modules/react-native-gifted-chat
+!node_modules/react-native-action-button
 npm-debug.log
 
 # BUCK
