@@ -9,7 +9,6 @@ import ChatListComponent from '../components/ChatListComponent';
 export default class ChatListView extends Component {
     static propTypes = {
       title: PropTypes.string.isRequired,
-      showOpenChatsOnly: PropTypes.bool.isRequired,
       onCreateChatPressed: PropTypes.func.isRequired,
     }
 
@@ -70,9 +69,7 @@ export default class ChatListView extends Component {
                   </Button>
                 </Header>
                 <View style={{flex:1}}>
-                  { !this.props.isOpenChatsOnly && this.state.showCategoryFilter ?
-                    <View style={styles.categoryButtonContainer}>{ categoryButtons }</View> :
-                    null }
+                  <View style={styles.categoryButtonContainer}>{ categoryButtons }</View>
                   <ChatListComponent
                     refresh={this.state.refresh}
                     searchTerm={this.state.searchTerm}
